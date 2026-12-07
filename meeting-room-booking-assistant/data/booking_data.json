@@ -1,0 +1,26 @@
+{
+    "bookings": [
+        {
+            "booking_id": "BK1001",
+            "employee_id": "EMP01",
+            "room_id": "R001",
+            "room_name": "Everest",
+            "date": "2026-12-15",
+            "start_time": "10:00",
+            "end_time": "11:00",
+            "purpose": "Ai training",
+            "attendees": 3
+        },
+        {
+            "booking_id": "BK1002",
+            "employee_id": "EMP01",
+            "room_id": "R001",
+            "room_name": "Everest",
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": "11:00",
+            "purpose": "personal training",
+            "attendees": 3
+        }
+    ]
+}

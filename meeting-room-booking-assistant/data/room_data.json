@@ -1,0 +1,69 @@
+
+{
+  "rooms": [
+    {
+      "room_id": "R001",
+      "room_name": "Everest",
+      "capacity": 10,
+      "facilities": [
+        "Projector",
+        "Whiteboard",
+        "Video Call",
+        "WiFi"
+      ]
+    },
+    {
+      "room_id": "R002",
+      "room_name": "Nilgiri",
+      "capacity": 6,
+      "facilities": [
+        "Video Call",
+        "Whiteboard",
+        "WiFi"
+      ]
+    },
+    {
+      "room_id": "R003",
+      "room_name": "Himalaya",
+      "capacity": 8,
+      "facilities": [
+        "Projector",
+        "Whiteboard",
+        "WiFi"
+      ]
+    },
+    {
+      "room_id": "R004",
+      "room_name": "Meeting Room 4",
+      "capacity": 12,
+      "facilities": [
+        "Projector",
+        "Video Call",
+        "Whiteboard",
+        "WiFi"
+      ]
+    },
+    {
+      "room_id": "R005",
+      "room_name": "Meeting Room 5",
+      "capacity": 15,
+      "facilities": [
+        "Projector",
+        "Whiteboard",
+        "WiFi",
+        "Conference Phone"
+      ]
+    },
+        {
+      "room_id": "R006",
+      "room_name": "Meeting Room 1",
+      "capacity": 12,
+      "facilities": [
+        "Projector",
+        "Video Call",
+        "Whiteboard",
+        "WiFi"
+      ]
+    }
+  ]
+}

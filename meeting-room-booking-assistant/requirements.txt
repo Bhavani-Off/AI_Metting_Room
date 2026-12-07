@@ -1,0 +1,7 @@
+mcp
+groq
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+httpx
